@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/cars_database.dir/src/main.cpp.o CMakeFiles/cars_database.dir/src/CarsDatabase.cpp.o -o cars_database  /usr/lib/x86_64-linux-gnu/libpqxx.so /usr/lib/x86_64-linux-gnu/libpq.so 

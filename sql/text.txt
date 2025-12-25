@@ -1,0 +1,110 @@
+       name        |             model             |      manufacturer       | popularity_rating 
+-------------------+-------------------------------+-------------------------+-------------------
+ Lightning McQueen | Corvette C6                   | Chevrolet               |                95
+ Doc Hudson        | Hudson Hornet                 | Hudson                  |                92
+ Mater             | International Harvester L-170 | International Harvester |                90
+ Sally Carrera     | Porsche 911 Carrera           | Porsche                 |                88
+ Cruz Ramirez      | Chevrolet Camaro              | Chevrolet               |                85
+ Finn McMissile    | AMC Pacer                     | AMC                     |                82
+(6 rows)
+
+              toy_name               |  character_name   |             model             |     voice_actor     | current_market_price | stock_quantity 
+-------------------------------------+-------------------+-------------------------------+---------------------+----------------------+----------------
+ Lightning McQueen Collector Edition | Lightning McQueen | Corvette C6                   | Owen Wilson         |                89.99 |             10
+ Doc Hudson Classic                  | Doc Hudson        | Hudson Hornet                 |                     |                66.54 |              3
+ Sally Carrera Glitter Edition       | Sally Carrera     | Porsche 911 Carrera           | Bonnie Hunt         |                46.57 |              5
+ Mater with Tow Hook                 | Mater             | International Harvester L-170 | Larry the Cable Guy |                29.99 |             30
+ Lightning McQueen Action Figure     | Lightning McQueen | Corvette C6                   | Owen Wilson         |                24.99 |             50
+ Cruz Ramirez Training Version       | Cruz Ramirez      | Chevrolet Camaro              |                     |                19.99 |             40
+ Jackson Storm Next-Gen              | Jackson Storm     | Next-Gen Stock Car            |                     |                17.99 |             35
+ Chick Hicks Toy Car                 | Chick Hicks       | Buick Regal                   |                     |                14.99 |             25
+(8 rows)
+
+      manufacturer       | total_toys | avg_price | min_price | max_price 
+-------------------------+------------+-----------+-----------+-----------
+ Hudson                  |          1 |     66.54 |     66.54 |     66.54
+ Porsche                 |          1 |     46.57 |     46.57 |     46.57
+ Chevrolet               |          3 |     44.99 |     19.99 |     89.99
+ International Harvester |          1 |     29.99 |     29.99 |     29.99
+ Pixar Motors            |          1 |     17.99 |     17.99 |     17.99
+ Buick                   |          1 |     14.99 |     14.99 |     14.99
+(6 rows)
+
+       name       |           model           |   manufacturer   | year | popularity_rating 
+------------------+---------------------------+------------------+------+-------------------
+ Finn McMissile   | AMC Pacer                 | AMC              | 1977 |                82
+ Holley Shiftwell | Velorum                   | Pixar Motors     | 2011 |                78
+ Strip Weathers   | Oldsmobile Delta 88       | Oldsmobile       | 1970 |                75
+ Ramone           | Chevrolet Impala Lowrider | Chevrolet        | 1959 |                75
+ Flo              | Showroom Motorama         | GM Motorama      | 1957 |                72
+ Luigi            | Fiat 500                  | Fiat             | 1957 |                70
+ Guido            | Isotta Fraschini forklift | Isotta Fraschini | 2002 |                68
+ Professor Z      | Zundapp Janus             | Zundapp          | 1958 |                60
+(8 rows)
+
+ movie  |    race_name     |  location  |  character_name   | finish_position | prize_money 
+--------+------------------+------------+-------------------+-----------------+-------------
+ Cars 2 | World Grand Prix | Japan      | Finn McMissile    |               1 |  2500000.00
+ Cars 2 | World Grand Prix | Japan      | Holley Shiftwell  |               2 |  2500000.00
+ Cars 2 | World Grand Prix | Japan      | Lightning McQueen |               3 |  2500000.00
+ Cars 3 | Dinoco 400       | Texas      | Jackson Storm     |               1 |   500000.00
+ Cars 3 | Dinoco 400       | Texas      | Lightning McQueen |               3 |   500000.00
+ Cars 3 | Piston Cup       | California | Lightning McQueen |               1 |  1000000.00
+ Cars 3 | Piston Cup       | California | Cruz Ramirez      |               2 |  1000000.00
+(7 rows)
+
+ id |           toy_name            | new_price | stock_quantity 
+----+-------------------------------+-----------+----------------
+  5 | Sally Carrera Glitter Edition |     51.23 |              5
+  6 | Doc Hudson Classic            |     73.19 |              3
+(2 rows)
+
+UPDATE 2
+ name | country | submitted_by | submission_date 
+------+---------+--------------+-----------------
+(0 rows)
+
+DELETE 0
+ title | release_year | character_count | avg_popularity 
+-------+--------------+-----------------+----------------
+ Cars  |         2006 |               4 |          84.00
+(1 row)
+
+  data_type  | product_code |              toy_name               | price_value | rating |       relevant_date        
+-------------+--------------+-------------------------------------+-------------+--------+----------------------------
+ Review Info | MAT001       | Lightning McQueen Action Figure     |             |      5 | 2025-12-25 01:54:32.701313
+ Review Info | MAT001       | Lightning McQueen Action Figure     |             |      4 | 2025-12-25 01:37:03.577205
+ Review Info | MAT001       | Lightning McQueen Action Figure     |             |      5 | 2025-12-25 01:37:03.577205
+ Review Info | MAT004       | Mater with Tow Hook                 |             |      5 | 2025-12-25 01:37:03.577205
+ Review Info | MAT005       | Sally Carrera Glitter Edition       |             |      5 | 2025-12-25 01:37:03.577205
+ Review Info | MAT006       | Doc Hudson Classic                  |             |      5 | 2025-12-25 01:37:03.577205
+ Review Info | MAT007       | Cruz Ramirez Training Version       |             |      4 | 2025-12-25 01:37:03.577205
+ Toy Info    | MAT004       | Mater with Tow Hook                 |       29.99 |        | 2025-12-25 01:37:03.572834
+ Toy Info    | MAT005       | Sally Carrera Glitter Edition       |       51.23 |        | 2025-12-25 01:37:03.572834
+ Toy Info    | MAT006       | Doc Hudson Classic                  |       73.19 |        | 2025-12-25 01:37:03.572834
+ Toy Info    | MAT002       | Lightning McQueen Collector Edition |       89.99 |        | 2025-12-25 01:37:03.572834
+ Toy Info    | MAT001       | Lightning McQueen Action Figure     |       24.99 |        | 2025-12-25 01:37:03.572834
+(12 rows)
+
+              toy_name               | scale | current_market_price |  character_name   | price_rank_in_scale | avg_price_in_scale |  price_category  
+-------------------------------------+-------+----------------------+-------------------+---------------------+--------------------+------------------
+ Lightning McQueen Collector Edition | 1:24  |                89.99 | Lightning McQueen |                   1 |              89.99 | Below or average
+ Doc Hudson Classic                  | 1:55  |                73.19 | Doc Hudson        |                   1 |              33.20 | Above average
+ Sally Carrera Glitter Edition       | 1:55  |                51.23 | Sally Carrera     |                   2 |              33.20 | Above average
+ Mater with Tow Hook                 | 1:55  |                29.99 | Mater             |                   3 |              33.20 | Below or average
+ Lightning McQueen Action Figure     | 1:55  |                24.99 | Lightning McQueen |                   4 |              33.20 | Below or average
+ Cruz Ramirez Training Version       | 1:55  |                19.99 | Cruz Ramirez      |                   5 |              33.20 | Below or average
+ Jackson Storm Next-Gen              | 1:55  |                17.99 | Jackson Storm     |                   6 |              33.20 | Below or average
+ Chick Hicks Toy Car                 | 1:55  |                14.99 | Chick Hicks       |                   7 |              33.20 | Below or average
+(8 rows)
+
+            toy_name             |  character_name   | current_price | original_price | price_increase | price_increase_percent | review_count | avg_rating 
+---------------------------------+-------------------+---------------+----------------+----------------+------------------------+--------------+------------
+ Doc Hudson Classic              | Doc Hudson        |         73.19 |          10.99 |          62.20 |                 565.97 |            1 |       5.00
+ Lightning McQueen Action Figure | Lightning McQueen |         24.99 |          12.99 |          12.00 |                  92.38 |            3 |       4.67
+ Lightning McQueen Action Figure | Lightning McQueen |         19.99 |          12.99 |           7.00 |                  53.89 |            3 |       4.67
+ Sally Carrera Glitter Edition   | Sally Carrera     |         51.23 |          38.49 |          12.74 |                  33.10 |            1 |       5.00
+ Lightning McQueen Action Figure | Lightning McQueen |         15.99 |          12.99 |           3.00 |                  23.09 |            3 |       4.67
+ Lightning McQueen Action Figure | Lightning McQueen |         12.99 |          12.99 |           0.00 |                   0.00 |            3 |       4.67
+(6 rows)
+

@@ -1,0 +1,3 @@
+/home/cage/Desktop/lr6final/build/CMakeFiles/cars_database.dir
+/home/cage/Desktop/lr6final/build/CMakeFiles/edit_cache.dir
+/home/cage/Desktop/lr6final/build/CMakeFiles/rebuild_cache.dir
